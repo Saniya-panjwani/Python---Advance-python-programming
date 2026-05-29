@@ -18,7 +18,7 @@ def save_post():
     title = title_entry.get()
     content = content_text.get("1.0", END)
 
-    if name == "" or title == "" or content.strip() == "":
+    if name == "" or title == "" or content == "":
         messagebox.showerror("Error", "Please fill all fields")
         return
 
