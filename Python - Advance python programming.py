@@ -60,7 +60,7 @@ def view_post():
 
 root = Tk()
 root.title("MiniBlog")
-root.geometry("600x500")
+root.geometry("600x400")
 
 Label(root, text="User Name").pack()
 
@@ -85,8 +85,4 @@ file_entry = Entry(root, width=40)
 file_entry.pack()
 
 Button(root, text="View Post", command=view_post).pack(pady=10)
-
-display_text = Text(root, height=10, width=50)
-display_text.pack()
-
 root.mainloop()
